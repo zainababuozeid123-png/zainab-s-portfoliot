@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/zainababuozeid123-png/zainab-s-portfoliot/static/css/main.d0a19948.css",
-    "main.js": "/zainababuozeid123-png/zainab-s-portfoliot/static/js/main.8d1499d2.js",
-    "index.html": "/zainababuozeid123-png/zainab-s-portfoliot/index.html",
-    "main.d0a19948.css.map": "/zainababuozeid123-png/zainab-s-portfoliot/static/css/main.d0a19948.css.map",
-    "main.8d1499d2.js.map": "/zainababuozeid123-png/zainab-s-portfoliot/static/js/main.8d1499d2.js.map"
+    "main.css": "/zainab-s-portfoliot/static/css/main.d0a19948.css",
+    "main.js": "/zainab-s-portfoliot/static/js/main.8d1499d2.js",
+    "index.html": "/zainab-s-portfoliot/index.html",
+    "main.d0a19948.css.map": "/zainab-s-portfoliot/static/css/main.d0a19948.css.map",
+    "main.8d1499d2.js.map": "/zainab-s-portfoliot/static/js/main.8d1499d2.js.map"
   },
   "entrypoints": [
     "static/css/main.d0a19948.css",
