@@ -1,23 +1,45 @@
-import logo from './logo.svg';
-import './App.css';
+
+import React, { useState } from "react";
+import {
+  BrowserRouter,
+  Routes,
+  Route
+} from "react-router-dom";
+
+import Home from "./pages/Home";
+import ProjectDetails from "./pages/ProjectDetails";
+import ScrollToTop from "./components/ScrollToTop";
 
 function App() {
+  const [darkMode, setDarkMode] = useState(false);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className={darkMode ? "app dark-mode" : "app"}>
+      <BrowserRouter>
+
+        <ScrollToTop />
+
+        <Routes>
+          <Route
+            path="/"
+            element={
+              <Home
+                darkMode={darkMode}
+                setDarkMode={setDarkMode}
+              />
+            }
+          />
+
+          <Route
+            path="/project/:id"
+            element={<ProjectDetails 
+              darkMode={darkMode}
+              setDarkMode={setDarkMode}
+            />}
+          />
+        </Routes>
+
+      </BrowserRouter>
     </div>
   );
 }
