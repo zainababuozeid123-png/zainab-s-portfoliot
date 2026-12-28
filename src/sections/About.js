@@ -1,8 +1,10 @@
+
 import React from "react";
 import {
-  FiUser,
   FiBookOpen,
   FiCode,
+  FiBriefcase,
+  FiArrowUpRight,
   FiTarget
 } from "react-icons/fi";
 
@@ -37,31 +39,16 @@ function About() {
 
           <div className="about-right">
             <div className="about-content">
-              <h3>
-                Turning ideas into
-                <span> digital experiences.</span>
-              </h3>
+<p>
+  I'm Zainab Abou Zeid, a Management Information Systems
+  graduate passionate about web development.
+</p>
 
-              <p>
-                I'm Zainab Abou Zeid, a fresh graduate in
-                Management Information Systems from the
-                Islamic University of Lebanon.
-              </p>
-
-              <p>
-                I have a strong interest in web development
-                and enjoy creating modern, responsive and
-                user-friendly websites. Through academic
-                projects, I gained practical experience
-                working with front-end and back-end
-                technologies.
-              </p>
-
-              <p>
-                I'm currently expanding my skills in React
-                and continuously learning new technologies
-                to grow as a developer.
-              </p>
+<p>
+  I enjoy building modern, responsive websites and
+  continuously improving my skills through learning
+  and practical projects.
+</p>
 
               <div className="about-info-grid">
 
@@ -82,22 +69,31 @@ function About() {
                 </div>
 
                 <div className="about-info-item">
-                  <FiTarget />
+                  <FiBriefcase />
                   <div>
-                    <h4>Current Focus</h4>
-                    <p>React & Laravel</p>
+                    <h4>Internship</h4>
+                    <p>Full-Stack Development</p>
                   </div>
                 </div>
+<div className="about-info-item">
+                <FiTarget />
 
-                <div className="about-info-item">
-                  <FiUser />
-                  <div>
-                    <h4>Approach</h4>
-                    <p>Creative & Detail-Oriented</p>
-                  </div>
-                </div>
-
+<div>
+  <h4>My Goal</h4>
+<p>Building Creative Web Experiences</p>
+</div>
+</div>
               </div>
+
+              <a
+                href={`${process.env.PUBLIC_URL}/cv.pdf`}
+                target="_blank"
+                rel="noreferrer"
+                className="about-link"
+              >
+                View My CV <FiArrowUpRight />
+              </a>
+
             </div>
           </div>
 

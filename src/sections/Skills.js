@@ -18,9 +18,9 @@ import {
 
 const skills = [
   { name: "HTML5", icon: <FaHtml5 />, level: 100 },
-  { name: "CSS3", icon: <FaCss3Alt />, level: 90 },
+  { name: "CSS3", icon: <FaCss3Alt />, level: 95 },
   { name: "JavaScript", icon: <FaJs />, level: 80 },
-  { name: "Bootstrap", icon: <FaBootstrap />, level: 95 },
+  { name: "Bootstrap", icon: <FaBootstrap />, level: 100 },
 
   { name: "React.js", icon: <FaReact />, level: 80 },
   { name: "PHP", icon: <FaPhp />, level: 90 },

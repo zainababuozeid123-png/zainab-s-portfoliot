@@ -4,7 +4,8 @@ import {
   FiArrowUpRight,
   FiGithub,
   FiLinkedin,
-  FiCode
+  FiCode,
+  FiInstagram
 } from "react-icons/fi";
 
 function Hero() {
@@ -42,12 +43,15 @@ function Hero() {
             </div>
 
             <div className="hero-socials">
-              <a href="https://github.com/" target="_blank" rel="noreferrer">
+              <a href="https://github.com/zainababuozeid123-png" target="_blank" rel="noreferrer">
                 <FiGithub />
               </a>
-              <a href="https://linkedin.com/" target="_blank" rel="noreferrer">
+              <a href="https://www.linkedin.com/in/zainab-abuozeid-1614883b9/" target="_blank" rel="noreferrer">
                 <FiLinkedin />
               </a>
+              <a href="https://www.instagram.com/_zainab_abozeid_/" target="_blank" rel="noreferrer">
+                <FiInstagram />
+                </a>
             </div>
           </div>
 
