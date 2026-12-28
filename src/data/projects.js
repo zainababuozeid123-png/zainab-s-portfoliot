@@ -10,10 +10,10 @@ const projects = [
     role: "Web Developer",
 
     images: [
-      "/images/restaurant.png",
-      "/images/restaurant2.png",
-      "/images/restaurant3.png",
-      "/images/restaurant4.png"
+      `${process.env.PUBLIC_URL}/images/restaurant.png`,
+      `${process.env.PUBLIC_URL}/images/restaurant2.png`,
+      `${process.env.PUBLIC_URL}/images/restaurant3.png`,
+      `${process.env.PUBLIC_URL}/images/restaurant4.png`
     ],
 
     features: [
@@ -34,7 +34,7 @@ const projects = [
     role: "Web Developer",
 
     images: [
-      "/images/trendy.png",
+      `${process.env.PUBLIC_URL}/images/trendy.png`,
     ],
 
     features: [
@@ -55,10 +55,10 @@ const projects = [
     role: "Frontend Developer",
 
     images: [
-      "/images/projects/digital-menu/home.png",
-      "/images/projects/digital-menu/categories.png",
-      "/images/projects/digital-menu/menu-items.png",
-      "/images/projects/digital-menu/details.png"
+      `${process.env.PUBLIC_URL}/images/projects/digital-menu/home.png`,
+      `${process.env.PUBLIC_URL}/images/projects/digital-menu/categories.png`,
+      `${process.env.PUBLIC_URL}/images/projects/digital-menu/menu-items.png`,
+      `${process.env.PUBLIC_URL}/images/projects/digital-menu/details.png`
     ],
 
     features: [

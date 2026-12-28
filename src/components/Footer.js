@@ -12,11 +12,6 @@ function Footer() {
             Z<span>.</span>
           </a>
 
-         
-
-          <a href="#home" className="back-to-top">
-            Back to Top <FiArrowUp />
-          </a>
 
         </div>
 

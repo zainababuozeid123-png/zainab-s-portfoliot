@@ -53,14 +53,6 @@ function ProjectCard({ project }) {
   return (
     <div className="project-card">
 
-      <div className="project-card-top">
-
-        <span className="project-number">
-          {project.number}
-        </span>
-
-      </div>
-
       {/* Project Preview */}
       <div className="project-preview">
 
@@ -98,7 +90,6 @@ function ProjectCard({ project }) {
         <Link
           to={`/project/${project.id}`}
           className="project-details-link"
-          aria-label={`View ${project.title} details`}
         >
           <span>View Project Details</span>
           <FiArrowUpRight />

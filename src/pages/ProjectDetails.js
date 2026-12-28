@@ -45,7 +45,7 @@ function ProjectDetails() {
     return (
       <div className="project-not-found">
         <h2>Project Not Found</h2>
-        <Link to="/">Back to Home</Link>
+        <Link to="/#projects">Back to Home</Link>
       </div>
     );
   }
@@ -56,21 +56,12 @@ function ProjectDetails() {
 
       <div className="container">
 
-        {/* Back Link */}
-
-        <Link to="/#projects" className="back-link">
-          <FiArrowLeft />
-          Back to Projects
-        </Link>
 
 
         {/* Project Header */}
 
         <div className="simple-project-header">
 
-          <span className="details-small-title">
-            PROJECT {project.number}
-          </span>
 
           <h1>
             {project.title}

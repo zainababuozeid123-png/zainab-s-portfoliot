@@ -1,4 +1,3 @@
-
 import React from "react";
 import {
   FiUser,
@@ -18,32 +17,25 @@ function About() {
           <p>A little introduction about who I am and what I do.</p>
         </div>
 
-        <div className="row align-items-center g-5">
+        <div className="about-layout">
 
-          <div className="col-lg-5">
-           <div className="about-visual">
-  <div className="about-decoration"></div>
+          <div className="about-left">
+            <div className="about-visual">
+              <div className="about-decoration"></div>
 
-  <img
-    src="/images/zainab-about.png"
-    alt="Zainab Abou Zeid"
-    className="about-profile-image"
-  />
+              <img
+                src={`${process.env.PUBLIC_URL}/images/zainab-about.png`}
+                alt="Zainab Abou Zeid"
+                className="about-profile-image"
+              />
 
-    {/* Decorative Sparkles */}
-    <div className="hero-sparkle sparkle-one">✦</div>
-    <div className="hero-sparkle sparkle-two">✧</div>
-    <div className="hero-sparkle sparkle-three">✦</div>
-    
-    {/* Decorative Sparkles */}
-    <div className="hero-sparkle sparkle-one">✦</div>
-    <div className="hero-sparkle sparkle-two">✧</div>
-    <div className="hero-sparkle sparkle-three">✦</div>
-  
-</div>
+              <div className="hero-sparkle sparkle-one">✦</div>
+              <div className="hero-sparkle sparkle-two">✧</div>
+              <div className="hero-sparkle sparkle-three">✦</div>
+            </div>
           </div>
 
-          <div className="col-lg-7">
+          <div className="about-right">
             <div className="about-content">
               <h3>
                 Turning ideas into
@@ -106,7 +98,6 @@ function About() {
                 </div>
 
               </div>
-
             </div>
           </div>
 

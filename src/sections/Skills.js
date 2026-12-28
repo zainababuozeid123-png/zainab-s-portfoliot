@@ -45,10 +45,10 @@ function Skills() {
         </div>
 
         <div className="skills-dashboard">
-          <div className="row g-4">
+<div className="row g-2 g-md-4">
 
-            {skills.map((skill, index) => (
-              <div className="col-lg-4 col-md-6" key={skill.name}>
+  {skills.map((skill, index) => (
+    <div className="col-6 col-lg-4" key={skill.name}>
                 <div className="skill-item">
 
                   <div className="skill-info">

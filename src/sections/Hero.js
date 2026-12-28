@@ -62,11 +62,11 @@ function Hero() {
 
     {/* Main Profile Image */}
     <div className="hero-image-wrapper">
-      <img
-        src="/images/zainab-hero.png"
-        alt="Zainab - Full Stack Web Developer"
-        className="hero-profile-image"
-      />
+     <img
+  src={`${process.env.PUBLIC_URL}/images/zainab-hero.png`}
+  alt="Zainab - Full Stack Web Developer"
+  className="hero-profile-image"
+/>
 
       <div className="image-glow"></div>
     </div>

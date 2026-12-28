@@ -6,40 +6,44 @@ import {
   Route
 } from "react-router-dom";
 
+import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import ProjectDetails from "./pages/ProjectDetails";
 import ScrollToTop from "./components/ScrollToTop";
+import Footer from "./components/Footer";
 
 function App() {
+
   const [darkMode, setDarkMode] = useState(false);
 
   return (
     <div className={darkMode ? "app dark-mode" : "app"}>
-      <BrowserRouter>
+
+      <BrowserRouter basename="/zainab-s-portfoliot">
+
+        <Navbar
+          darkMode={darkMode}
+          setDarkMode={setDarkMode}
+        />
 
         <ScrollToTop />
 
         <Routes>
+
           <Route
             path="/"
-            element={
-              <Home
-                darkMode={darkMode}
-                setDarkMode={setDarkMode}
-              />
-            }
+            element={<Home darkMode={darkMode} />}
           />
 
           <Route
             path="/project/:id"
-            element={<ProjectDetails 
-              darkMode={darkMode}
-              setDarkMode={setDarkMode}
-            />}
+            element={<ProjectDetails darkMode={darkMode} />}
           />
-        </Routes>
 
+        </Routes>
+        <Footer />
       </BrowserRouter>
+
     </div>
   );
 }
